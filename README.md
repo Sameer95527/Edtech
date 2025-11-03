@@ -245,89 +245,7 @@ The frontend will start at: `http://localhost:5173`
 
 ---
 
-## 📚 API Documentation
 
-### Authentication Endpoints
-
-#### POST `/api/v1/auth/signup`
-Register a new user
-```json
-{
-  "email": "user@example.com",
-  "username": "johndoe",
-  "full_name": "John Doe",
-  "password": "password123"
-}
-```
-
-#### POST `/api/v1/auth/login`
-Login and receive JWT token
-```json
-{
-  "email": "user@example.com",
-  "password": "password123"
-}
-```
-
-#### GET `/api/v1/auth/me`
-Get current user profile (requires auth token)
-
-### Session Endpoints
-
-#### POST `/api/v1/sessions/`
-Create a new learning session
-```json
-{
-  "mode": "education",
-  "subject": "python"
-}
-```
-
-#### GET `/api/v1/sessions/`
-Get all user sessions
-
-#### GET `/api/v1/sessions/{session_id}`
-Get specific session details
-
-### Chat Endpoints
-
-#### POST `/api/v1/chat/`
-Send message and get AI response
-```json
-{
-  "message": "I want to learn Python",
-  "session_id": 1
-}
-```
-
-#### GET `/api/v1/chat/{session_id}/messages`
-Get all messages for a session
-
-### Evaluation Endpoints
-
-#### POST `/api/v1/evaluation/`
-Evaluate a session and generate report
-```json
-{
-  "session_id": 1
-}
-```
-
-#### GET `/api/v1/evaluation/reports`
-Get all user reports
-
----
-
-## 🔐 Demo Credentials
-
-For testing purposes:
-
-**Email**: `demo@realworlded.com`  
-**Password**: `demo123`
-
-*Note: You'll need to create this account first via signup, or create your own.*
-
----
 
 ## 🌐 Deployment
 
@@ -356,63 +274,7 @@ DATABASE_URL=postgresql://user:password@host:port/database
 
 ---
 
-## 📁 Project Structure
 
-```
-realworlded/
-├── backend/
-│   ├── app/
-│   │   ├── agents/          # AI agent implementations
-│   │   │   └── agents.py
-│   │   ├── api/             # API routes
-│   │   │   ├── deps.py      # Dependencies
-│   │   │   └── v1/
-│   │   │       ├── endpoints/
-│   │   │       │   ├── auth.py
-│   │   │       │   ├── sessions.py
-│   │   │       │   ├── chat.py
-│   │   │       │   └── evaluation.py
-│   │   │       └── api.py
-│   │   ├── core/            # Core configuration
-│   │   │   ├── config.py
-│   │   │   └── security.py
-│   │   ├── db/              # Database
-│   │   │   └── database.py
-│   │   ├── models/          # SQLAlchemy models
-│   │   │   └── models.py
-│   │   └── schemas/         # Pydantic schemas
-│   │       └── schemas.py
-│   ├── main.py              # FastAPI app entry point
-│   ├── requirements.txt
-│   └── .env
-├── frontend/
-│   ├── src/
-│   │   ├── components/
-│   │   │   └── ui/          # Reusable UI components
-│   │   ├── lib/
-│   │   │   ├── api.js       # API client
-│   │   │   └── utils.js     # Utilities
-│   │   ├── pages/
-│   │   │   ├── Landing.jsx
-│   │   │   ├── Login.jsx
-│   │   │   ├── Signup.jsx
-│   │   │   ├── Dashboard.jsx
-│   │   │   ├── Chat.jsx
-│   │   │   ├── Reports.jsx
-│   │   │   └── ReportDetail.jsx
-│   │   ├── store/
-│   │   │   └── store.js     # Zustand state management
-│   │   ├── App.jsx
-│   │   ├── main.jsx
-│   │   └── index.css
-│   ├── package.json
-│   ├── vite.config.js
-│   ├── tailwind.config.js
-│   └── .env
-└── README.md
-```
-
----
 
 ## 🎯 Key Features Explained
 
@@ -498,16 +360,11 @@ Contributions are welcome! Please follow these steps:
 
 ---
 
-## 📞 Support
 
-For support, email support@realworlded.com or open an issue on GitHub.
 
 ---
 
-## 🎉 Demo & Live Version
 
-- **Live Demo**: [Coming Soon]
-- **Video Walkthrough**: [Coming Soon]
 - **Documentation**: `http://localhost:8000/docs` (when backend is running)
 
 ---
